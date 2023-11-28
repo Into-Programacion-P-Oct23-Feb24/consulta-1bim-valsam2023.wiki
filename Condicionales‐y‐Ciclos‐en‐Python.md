@@ -53,6 +53,10 @@ Igual que con el bucle while, se puede usar la sentencia else para agregar una a
 
 tecnología, E. b. (1 de Junio de 2023). Escuela británica de artes creativas y tecnología. Recuperado el 28 de Noviembre de 2023, de https://ebac.mx/blog/ciclos-en-python#:~:text=Python%20cuenta%20con%20dos%20tipos,un%20n%C3%BAmero%20definido%20de%20iteraciones.
 
+Bustamante, S. J. (1 de Enero de 2021). FreeCodeCamp. Recuperado el 28 de Noviembre de 2023, de https://www.freecodecamp.org/espanol/news
+
+
+
 
 
 
