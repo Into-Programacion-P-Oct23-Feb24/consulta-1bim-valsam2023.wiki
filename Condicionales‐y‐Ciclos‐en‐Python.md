@@ -1,6 +1,7 @@
 # Condicionales y Ciclos en Python
 ## Condicionales
 Las condicionales que se estructuran en python son el "if", "elif", "if else", que permiten condicionar la ejecución de uno o varios bloques de sentencia al cumplimiento de una o varias variables.
+
 El **"if"** permite que un programa ejecute unas instrucciones cuando se cumpla una condición. La condición se evalúa siempre si el resultado es True se ejecuta el bloque de sentencias, pero si el resultado es False no se ejecuta el bloque de sentencias. La sintaxis es la siguiente:
 
 1. if condición:
@@ -33,6 +34,7 @@ El **"if else"** es el caso contrario en la condición, esto quiere decir que si
 
 ## Ciclos en Python 
 Python cuenta con dos tipos de bucles fundamentales: While, los que tienen un número indefinido de iteraciones, For, los que tienen un número definido de iteraciones.
+
 **While:** Es una forma de iteración en Python que permite repetir la ejecución de un bloque de código siempre y cuando la condición del bucle sea verdadera. El código del cuerpo del bucle debe cambiar una o más variables hasta que la condición resulte falsa y el bucle termine. La sintaxis es la siguiente:
 
 while (condición):
